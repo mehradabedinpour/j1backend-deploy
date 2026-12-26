@@ -1,0 +1,16 @@
+{
+  "name": "artan-farabin-sepehr",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild frontend/glass.jsx --bundle --minify --legal-comments=linked --outfile=assest/scripts/glass.js"
+  },
+  "dependencies": {
+    "glisse": "1.0.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12"
+  }
+}

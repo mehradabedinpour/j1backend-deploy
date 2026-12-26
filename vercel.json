@@ -1,0 +1,6 @@
+{
+  "outputDirectory": "vercel-public",
+  "rewrites": [
+    { "source": "/:path*", "destination": "https://YOUR-RENDER-APP.onrender.com/:path*" }
+  ]
+}

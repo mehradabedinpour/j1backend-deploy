@@ -1,0 +1,7 @@
+.git
+node_modules
+.npm-cache
+.preview
+storage/*
+!storage/.htaccess
+*.zip
