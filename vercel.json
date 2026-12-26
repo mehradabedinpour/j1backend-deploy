@@ -1,6 +1,7 @@
 {
   "outputDirectory": "vercel-public",
   "rewrites": [
-    { "source": "/:path*", "destination": "https://YOUR-RENDER-APP.onrender.com/:path*" }
+    { "source": "/", "destination": "https://artanfarabinsepehr.onrender.com/index.php" },
+    { "source": "/:path*", "destination": "https://artanfarabinsepehr.onrender.com/:path*" }
   ]
 }
